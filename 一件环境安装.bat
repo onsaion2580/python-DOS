@@ -1,5 +1,6 @@
 title 一键安装脚本
 cd /d C:\Windows\System32
+python.exe -m pip install --upgrade pip -i https://pypi.tuna.tsinghua.edu.cn/simple
 python -m pip install requests -i https://pypi.tuna.tsinghua.edu.cn/simple
 python -m pip install numpy scipy matplotlib -i https://pypi.tuna.tsinghua.edu.cn/simple
 python -m pip install urllib3 -i https://pypi.tuna.tsinghua.edu.cn/simple
